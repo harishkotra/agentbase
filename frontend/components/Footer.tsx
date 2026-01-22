@@ -21,7 +21,7 @@ export const Footer = () => {
                     <Link href="/privacy" className="text-sm font-medium underline-offset-4 hover:underline">
                         Privacy
                     </Link>
-                    <Link href="https://github.com/agentbuilder/agentbase" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-foreground">
+                    <Link href="https://github.com/harishkotra/agentbase" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-foreground">
                         <Github className="h-5 w-5" />
                     </Link>
                 </div>
