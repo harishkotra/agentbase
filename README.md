@@ -2,6 +2,14 @@
 
 **Agentbase** is a powerful, full-stack AI Agent platform designed to build, deploy, and manage knowledge-grounded AI assistants. It combines a modern Next.js frontend with a robust FastAPI backend, leveraging the Agno framework, LanceDB for vector storage, and Ollama for local LLM inference.
 
+<img width="1356" height="1154" alt="Screenshot at Jan 22 18-47-46" src="https://github.com/user-attachments/assets/023933ac-e23a-4491-be5a-0e8bf120bfa4" />
+<img width="1357" height="1368" alt="screencapture-localhost-3000-agent-525a13eb-c77f-4aa6-a843-e22e97350b40-2026-01-22-18_48_06" src="https://github.com/user-attachments/assets/4a13ecba-22cb-427e-b5bb-9f6f0b596f5c" />
+<img width="1357" height="1368" alt="screencapture-localhost-3000-agent-525a13eb-c77f-4aa6-a843-e22e97350b40-2026-01-22-18_48_23" src="https://github.com/user-attachments/assets/85832afd-9cdd-4ba8-9cf9-a5562874ed91" />
+<img width="1357" height="1368" alt="screencapture-localhost-3000-agent-525a13eb-c77f-4aa6-a843-e22e97350b40-2026-01-22-18_48_35" src="https://github.com/user-attachments/assets/b37b3453-74fb-47f1-b0b5-ea8d1e6ea816" />
+<img width="1329" height="895" alt="Screenshot at Jan 22 18-48-57" src="https://github.com/user-attachments/assets/a34cce71-494a-44d3-a7c1-4fccacd29afa" />
+<img width="1320" height="730" alt="Screenshot at Jan 22 18-49-06" src="https://github.com/user-attachments/assets/933512c3-2cfa-4bc5-aebf-7951971c8891" />
+
+
 ## 🚀 Features
 
 *   **Custom AI Agents**: Create and configure agents with specific names, descriptions, and system prompts.
